@@ -1,0 +1,41 @@
+# Byte-compiled / cache / Jupyter checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual enviroments & Conda
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# Enviroment variables, secrets & credentials 
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+
+# Raw & large data files 
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.xlsx
+*.pkl
+*.h5
+
+# model
+models/*.joblib
+
+# Power BI backup / lock files 
+*.pbit
+~$*.pbix
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
